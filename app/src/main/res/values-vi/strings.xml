@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">OpenMouse</string>
+    <string name="accessibility_service_label">Con trỏ OpenMouse</string>
+    <string name="accessibility_service_description">Cho phép bạn điều khiển thiết bị này bằng chuột hoặc chuột bi (trackball). OpenMouse hiển thị con trỏ hình chữ thập lớn và tự nhấp khi con trỏ đứng yên, nên bạn không cần bấm nút chuột. Được thiết kế cho người bị run tay hoặc gặp khó khăn với các thao tác đòi hỏi vận động tinh.</string>
+
+    <string name="title">OpenMouse</string>
+    <string name="tagline">Điều khiển thiết bị bằng chuột, không cần dùng màn hình cảm ứng.</string>
+
+    <string name="status_enabled">OpenMouse đang bật. Di chuyển chuột để điều khiển con trỏ hình chữ thập; giữ chuột yên hoặc nhấp để thao tác. Dùng menu ở cạnh phải để nhấn đúp, nhấn giữ và điều hướng.</string>
+    <string name="status_disabled">OpenMouse đang tắt. Bật dịch vụ trợ năng để bắt đầu.</string>
+
+    <string name="how_it_works_title">Cách hoạt động</string>
+    <string name="how_it_works_body">1. Kết nối chuột USB hoặc Bluetooth.\n2. Nhấn nút bên dưới rồi bật \"Con trỏ OpenMouse\" trong mục Dịch vụ đã cài đặt.\n3. Con trỏ hình chữ thập lớn sẽ di chuyển theo chuột. Khi bạn ngừng di chuyển chuột, con trỏ sẽ tự nhấp.</string>
+
+    <string name="open_settings">Mở cài đặt trợ năng</string>
+    <string name="refresh_status">Làm mới trạng thái</string>
+    <string name="open_app_settings">Cài đặt OpenMouse</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Cài đặt OpenMouse</string>
+    <string name="settings_dwell_click">Tự động nhấp khi con trỏ đứng yên</string>
+    <string name="settings_dwell_time">Thời gian chờ trước khi nhấp</string>
+    <string name="settings_move_tolerance">Khoảng cách di chuyển cho phép</string>
+    <string name="settings_post_action_tolerance">Khoảng cách cần di chuyển để kích hoạt lại sau khi nhấp</string>
+    <string name="settings_scroll_repeat">Thời gian giữa các lần cuộn</string>
+    <string name="settings_cursor_size">Kích thước con trỏ</string>
+    <string name="settings_cursor_opacity">Độ mờ đục của con trỏ</string>
+    <string name="settings_dock_opacity">Độ mờ đục của thanh công cụ</string>
+    <string name="settings_cursor_color">Màu con trỏ</string>
+    <string name="settings_menu_side">Vị trí menu</string>
+    <string name="settings_menu_left">Bên trái</string>
+    <string name="settings_menu_right">Bên phải</string>
+    <string name="settings_apply_note">Khi OpenMouse đang chạy, các thay đổi có hiệu lực ngay.</string>
+    <string name="settings_dwell_value">Thời gian chờ trước khi nhấp:   %1$.1f s</string>
+    <string name="settings_move_value">Khoảng cách di chuyển cho phép:   %1$d dp</string>
+    <string name="settings_post_action_value">Khoảng cách cần di chuyển để kích hoạt lại sau khi nhấp:   %1$d dp</string>
+    <string name="settings_scroll_repeat_value">Thời gian giữa các lần cuộn:   %1$d ms</string>
+    <string name="settings_size_value">Kích thước con trỏ:   %1$d%%</string>
+    <string name="settings_cursor_opacity_value">Độ mờ đục của con trỏ:   %1$d%%</string>
+    <string name="settings_dock_opacity_value">Độ mờ đục của thanh công cụ:   %1$d%%</string>
+
+    <!-- Updates section (compiled out when BuildConfig.UPDATER_ENABLED is false) -->
+    <string name="settings_updates">Cập nhật</string>
+    <string name="settings_update_check_on_launch">Kiểm tra bản cập nhật khi mở OpenMouse</string>
+    <string name="settings_update_check_now">Kiểm tra bản cập nhật ngay</string>
+    <string name="update_status_checking">Đang kiểm tra…</string>
+    <string name="update_status_up_to_date">Bạn đang dùng phiên bản mới nhất (%1$s)</string>
+    <string name="update_status_available">Đã có phiên bản %1$s</string>
+    <string name="update_status_downloading">Đang tải xuống… %1$d%%</string>
+    <string name="update_status_installing">Đang mở trình cài đặt…</string>
+    <string name="update_status_failed">Không thể kiểm tra bản cập nhật: %1$s</string>
+    <string name="update_status_signature_mismatch">Không cài đặt vì khóa ký của tệp đã tải xuống không khớp với khóa ký của ứng dụng này.</string>
+    <string name="update_status_allow_installs">Cho phép OpenMouse cài đặt bản cập nhật rồi thử lại</string>
+    <string name="update_error_no_release">không tìm thấy bản phát hành</string>
+    <string name="update_error_untrusted_url">tệp tải xuống không được lưu trữ trên GitHub</string>
+    <string name="update_error_too_large">tệp tải xuống quá lớn</string>
+    <string name="update_error_size_mismatch">tệp chưa được tải xuống đầy đủ</string>
+    <string name="update_dialog_title">Đã có OpenMouse %1$s</string>
+    <string name="update_dialog_no_notes">Không có ghi chú phát hành.</string>
+    <string name="update_dialog_install">Tải xuống và cài đặt</string>
+    <string name="update_dialog_not_now">Để sau</string>
+
+    <string-array name="cursor_color_names">
+        <item>Vàng</item>
+        <item>Xanh lá</item>
+        <item>Xanh lơ</item>
+        <item>Hồng cánh sen</item>
+        <item>Trắng</item>
+        <item>Cam</item>
+    </string-array>
+
+    <!-- Action badge beside the cross-hair: the current mode, named in words
+         because the dock itself draws symbols. -->
+    <string name="badge_double_tap">Nhấn đúp</string>
+    <string name="badge_long_press">Nhấn giữ</string>
+    <string name="badge_drag">Kéo</string>
+    <string name="badge_swipe">Vuốt</string>
+    <string name="badge_scroll_up">Cuộn ↑</string>
+    <string name="badge_scroll_down">Cuộn ↓</string>
+</resources>
